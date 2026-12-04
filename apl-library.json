@@ -1,0 +1,20 @@
+{
+  "name": "recordlinkage",
+  "package": "recordlinkage",
+  "version": "1.0.0",
+  "title": "مكتبة recordlinkage — مكتبة recordlinkage للغة APL للغة APL",
+  "description": "مكتبة recordlinkage للغة APL. كلمات عربية للغة APL تلف حزمة recordlinkage.",
+  "entry": "recordlinkage_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "recordlinkage"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "recordlinkage"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-recordlinkage"
+}
